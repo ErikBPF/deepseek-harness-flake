@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>ErikBPF/renovate-config"],
+  "packageRules": [
+    {
+      "description": "npmDepsHash in package.nix/plugins.nix is pinned by hand. Renovate cannot regenerate it, so an npm bump would land a broken build; bump @deepseek-ai/dsh with a hash update instead.",
+      "matchManagers": ["npm"],
+      "enabled": false
+    }
+  ]
+}
